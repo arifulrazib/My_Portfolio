@@ -22,11 +22,11 @@
     return '<span style="--i:' + i + '">' + (ch === " " ? "&nbsp;" : ch) + "</span>";
   }).join("");
 
-  var DUR = 2200, t0 = performance.now(), done = false, raf;
+  var DUR = 1300, t0 = performance.now(), done = false, raf;
   var bar = document.getElementById("iBar"), cnt = document.getElementById("iCount");
   function ease(t) { return 1 - Math.pow(1 - t, 3); }
   function step(now) {
-    var p = Math.min(1, Math.max(0, (now - t0 - 350) / (DUR - 350)));
+    var p = Math.min(1, Math.max(0, (now - t0 - 150) / (DUR - 150)));
     var v = ease(p);
     bar.style.transform = "scaleX(" + v + ")";
     cnt.textContent = ("00" + Math.round(v * 100)).slice(-3);
@@ -47,7 +47,7 @@
   // backup in case animation frames are paused (background tab, power saving)
   setTimeout(finish, DUR + 300);
   // safety net: the page is never left behind the intro
-  setTimeout(function () { finish(); body.classList.remove("intro-on"); if (intro.parentNode) intro.parentNode.removeChild(intro); }, 5000);
+  setTimeout(function () { finish(); body.classList.remove("intro-on"); if (intro.parentNode) intro.parentNode.removeChild(intro); }, 3500);
 
   intro.addEventListener("click", finish);
   addEventListener("keydown", function (e) { if (e.key === "Escape" || e.key === "Enter") finish(); });
