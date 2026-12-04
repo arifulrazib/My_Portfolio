@@ -246,7 +246,12 @@ body.work{background:var(--paper);min-height:100vh;
 .proj:hover .glow,.proj:focus-visible .glow{opacity:.35}
 .proj:hover .ring::before,.proj:hover .glow::before,.proj:focus-visible .ring::before,.proj:focus-visible .glow::before{animation-play-state:running}
 .facts{position:absolute;left:14px;right:14px;top:14px;display:flex;gap:6px;flex-wrap:wrap;pointer-events:none}
-.facts span{background:rgba(247,246,242,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:8px;padding:6px 9px;line-height:1.25}
+.facts span{background:rgba(247,246,242,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:8px;padding:6px 9px;line-height:1.25;
+  /* hidden until hover: each chip drops in from above, one after another */
+  opacity:0;transform:translateY(-14px);transition:opacity .2s ease,transform .3s var(--ease)}
+.proj:hover .facts span,.proj:focus-visible .facts span{opacity:1;transform:none}
+.proj:hover .facts span:nth-child(2),.proj:focus-visible .facts span:nth-child(2){transition-delay:.05s}
+.proj:hover .facts span:nth-child(3),.proj:focus-visible .facts span:nth-child(3){transition-delay:.1s}
 .facts small{display:block;font-size:9.5px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
 .facts b{font-size:13px;font-weight:600}
 .open{position:absolute;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:18px;transform:scale(.6);opacity:0;transition:.45s var(--ease)}
