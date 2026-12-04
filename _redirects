@@ -1,0 +1,3 @@
+# Netlify redirects: the work page is now the main page, so old links still land there
+/work.html  /  301
+/work       /  301

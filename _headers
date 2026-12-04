@@ -1,0 +1,31 @@
+# Netlify headers (works with drag-and-drop deploys)
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Project images and icons rarely change: cache for 30 days
+/images/*
+  Cache-Control: public, max-age=2592000
+
+/favicon.svg
+  Cache-Control: public, max-age=2592000
+
+# Always serve the latest page and résumé
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/about.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/intro.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/style.css
+  Cache-Control: public, max-age=0, must-revalidate
+
+/resume.pdf
+  Cache-Control: public, max-age=0, must-revalidate
+  Content-Disposition: inline; filename="Ariful-Islam-Resume.pdf"

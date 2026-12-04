@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Ariful Islam — UI/UX Designer</title>
+<meta name="description" content="Selected UI/UX projects by Ariful Islam: fintech, websites, mobile apps and landing pages.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/avatar.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ariful Islam — UI/UX Designer">
+<meta property="og:description" content="12 projects across fintech, websites, mobile apps and landing pages.">
+<meta property="og:image" content="images/4577ff253789591.Y3JvcCwxMDA2MCw3ODY4LDAsMA.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="work">
+
+<!-- first-visit intro: grid draws in, gradient light, name reveal, counter, then reveals the page -->
+<div id="intro" aria-hidden="true" hidden>
+  <div class="i-grid"></div>
+  <div class="i-glow"></div>
+  <div class="i-core">
+    <span class="ava i-ava" style="--s:88px"><i class="glow"></i><i class="ring"></i><img src="images/avatar.jpg" alt="" width="88" height="88"></span>
+    <p class="i-name" id="iName">Ariful Islam</p>
+    <p class="i-role">UI/UX Designer · Dhaka</p>
+    <div class="i-bar"><b id="iBar"></b></div>
+    <span class="i-count mono" id="iCount">000</span>
+  </div>
+  <button class="i-skip mono" id="iSkip" type="button">Skip intro</button>
+</div>
+<script src="intro.js"></script>
+
+<div class="wrap">
+  <header class="whead">
+    <a class="who" href="about.html" style="text-decoration:none" aria-label="About Ariful Islam">
+      <span class="ava" style="--s:58px"><i class="glow" aria-hidden="true"></i><i class="ring" aria-hidden="true"></i><img src="images/avatar.jpg" alt="" width="58" height="58"></span>
+      <div>
+        <h1>Ariful Islam</h1>
+        <p>UI/UX Designer</p>
+      </div>
+    </a>
+    <div class="side">
+      <time class="status clock" id="clock" aria-label="Local time in Dhaka"><i></i>Dhaka · <span>--:--:--</span></time>
+    </div>
+  </header>
+
+  <p class="pitch">Designing money apps people <b>trust</b>. Now at <b>Brain Station 23</b>, building for banks, remittance services and digital wallets.</p>
+
+  <div class="bar" id="bar">
+    <nav class="tabs" aria-label="Pages">
+      <a class="tab on" href="index.html" aria-current="page">Work<sup>12</sup></a>
+      <a class="tab" href="about.html#about">About</a>
+      <a class="tab" href="resume.pdf" target="_blank" rel="noopener">Résumé <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 12L5 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></a>
+      <a class="tab" href="about.html#contact">Contact</a>
+    </nav>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  </div>
+
+  <main class="grid" id="grid" aria-live="polite"></main>
+
+  <section class="wfoot">
+    <h3>Got a product people need to <em>trust</em>?</h3>
+    <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mdarifulrazib@gmail.com&amp;su=Project%20inquiry" target="_blank" rel="noopener">Contact now <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 12L5 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></a>
+  </section>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const G = "https://www.behance.net/gallery/", IMG = "images/";
+
+// f = filter tags · k = kind · p = platform · d = one-line description
+const P = [
+  {t:"Bangladesh Tourism Redesign", k:"Website", p:"Desktop · Mobile", f:"web case", i:"4577ff253789591.Y3JvcCwxMDA2MCw3ODY4LDAsMA.png", u:"253789591/Bangladesh-Tourism-Website-Redesign", d:"Rethinking how the world discovers Bangladesh."},
+  {t:"Home Find App", k:"UX case study", p:"iOS · Android", f:"app case", i:"e6a910239689005.Y3JvcCw0MDQ2LDMxNjUsODAsMA.png", u:"239689005/Home-Find-App-UXUI-Case-Study", d:"An end-to-end UX case study for finding a home to rent."},
+  {t:"Remittance Transfer", k:"Fintech landing", p:"Web", f:"landing fintech", i:"06c1a6248853261.Y3JvcCwyODgwLDIyNTIsMCww.jpg", u:"248853261/Remittance-Transfer-Landing-Page", d:"A landing page that makes sending money home feel safe."},
+  {t:"Admin Portal", k:"Dashboard", p:"Web app", f:"web", i:"dcf56c234552601.Y3JvcCw3NjcwLDYwMDAsMTcwLDA.png", u:"234552601/Admin-Portal-Website-Design", d:"Dense data, made calm and easy to scan."},
+  {t:"eKYC: Know Your Customer", k:"Fintech flow", p:"Mobile", f:"app fintech", i:"4cdba3215116103.Y3JvcCwyODgxLDIyNTMsMCw0Mg.png", u:"215116103/Know-your-customer-eKYC", d:"Identity checks broken into small, clear steps."},
+  {t:"Flight Booking", k:"UX case study", p:"Web", f:"web case", i:"83617f233907301.Y3JvcCwyNTYwLDIwMDIsMCw3Ng.png", u:"233907301/Flight-Booking-Website-Case-Study", d:"Fewer steps from search to boarding pass."},
+  {t:"E-Commerce Website", k:"Website", p:"Web", f:"web", i:"5064ab256343145.Y3JvcCwxNjM2LDEyODAsODUsMA.png", u:"256343145/E-Commerce-Website-Design", d:"A storefront that keeps browsing light and checkout short."},
+  {t:"বাসা খুঁজুন: Home Finder", k:"Bangla UI", p:"Mobile", f:"app", i:"98614a227308829.Y3JvcCwyNDAwLDE4NzcsMCww.png", u:"227308829/_", d:"A rental app designed in Bangla for local renters."},
+  {t:"Ethereum App Store", k:"Crypto app", p:"Mobile", f:"app fintech", i:"8ca387213401381.Y3JvcCwxMjg0LDEwMDQsMCw4ODY.png", u:"213401381/Ethereum-New-Mobile-App-Store-Design", d:"An app store concept for the Ethereum ecosystem."},
+  {t:"EcoSip Bottles", k:"Product landing", p:"Web", f:"landing", i:"d49b73232715487.Y3JvcCw0MzAzLDMzNjYsMjEsMA.png", u:"232715487/EcoSip-Reusable-Bottles-Landing-Page", d:"A fresh landing page for a reusable bottle brand."},
+  {t:"BrandConnect", k:"Agency landing", p:"Web", f:"landing", i:"6c5b14225442145.Y3JvcCwyNjUwLDIwNzMsMjk1LDA.png", u:"225442145/BrandConnect-Where-strategy-meets-creativity", d:"A bold landing page for a strategy and creative agency."},
+  {t:"TasteTrail Food App", k:"Food app", p:"Mobile", f:"app", i:"911c68206246841.Y3JvcCw4MDgsNjMyLDAsMA.png", u:"206246841/TasteTrail-Food-App-Design", d:"Discover, order and track food in a few taps."}
+];
+const F = [["all","All"],["fintech","Fintech"],["web","Web"],["app","Mobile"],["landing","Landing"],["case","Case studies"]];
+
+$("#grid").innerHTML = P.map((p, n) => `
+  <a class="proj" href="${G + p.u}" target="_blank" rel="noopener" data-f="${p.f}">
+    <div class="shot">
+      <i class="glow" aria-hidden="true"></i><i class="ring" aria-hidden="true"></i>
+      <div class="pic">
+      <img src="${IMG + p.i}" alt="${p.t} preview" loading="${n < 4 ? "eager" : "lazy"}" width="808" height="632">
+      <div class="facts">
+        <span><small>Type</small><b>${p.k}</b></span>
+        <span><small>Platform</small><b>${p.p}</b></span>
+        <span><small>Tool</small><b>Figma</b></span>
+      </div>
+      <span class="open" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 12L5 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></span>
+      </div>
+    </div>
+    <div class="cap">
+      <div><h2>${p.t}</h2><p>${p.d}</p></div>
+      <span class="mono">${String(n + 1).padStart(2, "0")}</span>
+    </div>
+  </a>`).join("");
+
+const count = key => key === "all" ? P.length : P.filter(p => p.f.split(" ").includes(key)).length;
+$("#filters").innerHTML = F.map(([k, l]) =>
+  `<button class="chip" data-k="${k}" aria-pressed="${k === "all"}">${l}<small>${count(k)}</small></button>`).join("");
+
+const cards = [...document.querySelectorAll(".proj")];
+$("#filters").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+  const k = b.dataset.k;
+  cards.forEach(c => {
+    const on = k === "all" || c.dataset.f.split(" ").includes(k);
+    c.classList.toggle("hide", !on);
+    if (on) { c.classList.remove("in"); requestAnimationFrame(() => requestAnimationFrame(() => c.classList.add("in"))); }
+  });
+});
+
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin:"0px 0px -8% 0px"});
+cards.forEach(c => io.observe(c));
+
+// sticky bar border
+const bar = $("#bar");
+addEventListener("scroll", () => bar.classList.toggle("stuck", bar.getBoundingClientRect().top <= 0), {passive:true});
+
+// clock + year
+const fmt = new Intl.DateTimeFormat("en-US", {timeZone:"Asia/Dhaka", hour:"2-digit", minute:"2-digit", second:"2-digit", hour12:true});
+const clk = $("#clock span");
+const tick = () => clk.textContent = fmt.format(new Date());
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>

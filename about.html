@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>About — Ariful Islam</title>
+<meta name="description" content="Ariful Islam is a UI/UX designer in Dhaka who turns complex money tasks into simple, trustworthy screens for banks, remittance services and digital wallets.">
+<meta name="theme-color" content="#121212">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/avatar.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ariful Islam — UI/UX Designer">
+<meta property="og:description" content="Fintech product design from Dhaka: banking, remittance and digital wallets.">
+<meta property="og:image" content="images/4577ff253789591.Y3JvcCwxMDA2MCw3ODY4LDAsMA.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+<!-- first-visit intro: grid draws in, gradient light, name reveal, counter, then zooms into the card -->
+<div id="intro" aria-hidden="true" hidden>
+  <div class="i-grid"></div>
+  <div class="i-glow"></div>
+  <div class="i-core">
+    <span class="ava i-ava" style="--s:88px"><i class="glow"></i><i class="ring"></i><img src="images/avatar.jpg" alt="" width="88" height="88"></span>
+    <p class="i-name" id="iName">Ariful Islam</p>
+    <p class="i-role">UI/UX Designer · Dhaka</p>
+    <div class="i-bar"><b id="iBar"></b></div>
+    <span class="i-count mono" id="iCount">000</span>
+  </div>
+  <button class="i-skip mono" id="iSkip" type="button">Skip intro</button>
+</div>
+<script src="intro.js"></script>
+
+<canvas id="scribble" aria-hidden="true"></canvas>
+
+<header class="topbar">
+  <a class="logo" href="index.html" aria-label="Ariful Islam, home">AI<b>.</b></a>
+  <span class="mono status"><i></i>Dhaka · <span id="clock">--:--:--</span></span>
+</header>
+
+<p class="hint mono" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+  Move to scribble · hold to keep it
+</p>
+
+<main class="card" aria-labelledby="name">
+  <div class="who">
+    <a class="ava" href="#about" data-go="about" style="--s:76px" aria-label="About Ariful"><i class="glow" aria-hidden="true"></i><i class="ring" aria-hidden="true"></i><img src="images/avatar.jpg" alt="Portrait of Ariful Islam" width="76" height="76"></a>
+    <div>
+      <h1 id="name">Ariful Islam</h1>
+      <p>UI/UX Designer</p>
+    </div>
+  </div>
+
+  <div class="panels">
+    <!-- INTRO -->
+    <section class="panel on" id="p-intro" role="tabpanel" aria-label="Intro">
+      <div class="story">
+        <p><strong>Money</strong> is stressful enough. I design the screens that make it feel <span class="hl">simple, safe and clear</span>.</p>
+        <p>I'm a UI/UX designer at Brain Station 23 in Dhaka. For over two years I've shaped mobile and web apps for banks, remittance services and digital wallets: 15+ fintech features, from fixed deposits and EMI conversion to loans and foreign transfers.</p>
+        <p>I work from research and wireframes to prototypes and motion, side by side with product managers and developers until it ships.</p>
+      </div>
+      <div class="peek" id="peek"></div>
+      <div class="more"><span class="mono">Selected work</span><a href="index.html">See all 12 projects <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 12L5 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></a></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="panel" id="p-about" role="tabpanel" aria-label="About">
+      <div class="stats">
+        <div><b>2.5 yrs</b><span class="mono">In product</span></div>
+        <div><b>15+</b><span class="mono">Fintech features</span></div>
+        <div><b>20+</b><span class="mono">User flows</span></div>
+      </div>
+      <p class="h mono">Experience</p>
+      <ul class="tl">
+        <li><b>UI/UX Designer</b><small>Brain Station 23 · Full-time</small><time class="mono">2026 — Now</time></li>
+        <li><b>Associate UI/UX Designer</b><small>Brain Station 23 · Banking, cards, loans, investments</small><time class="mono">2024 — 26</time></li>
+        <li><b>Trainee</b><small>Brain Station 23 · E-commerce content and imagery</small><time class="mono">2024</time></li>
+        <li><b>Bachelor of Arts</b><small>Chattogram College</small><time class="mono">2017 — 21</time></li>
+      </ul>
+      <p class="h mono">What I do</p>
+      <div class="chips">
+        <span>UI/UX design</span><span>Design systems</span><span>Prototyping</span><span>Wireframing</span><span>User research</span><span>Interaction design</span><span>Lottie animation</span><span>Responsive design</span><span>Figma</span><span>Illustrator</span><span>Photoshop</span>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="panel" id="p-contact" role="tabpanel" aria-label="Contact">
+      <p class="contact-big">Have a product that people need to <em>trust</em>? Let's talk.</p>
+      <div class="rows">
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mdarifulrazib@gmail.com&amp;su=Project%20inquiry" target="_blank" rel="noopener">mdarifulrazib@gmail.com <span class="mono">Email <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 12L5 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></span></a>
+        <a href="tel:+8801839501436">+880 1839 501 436 <span class="mono">Call</span></a>
+        <div>Dhaka, Bangladesh <span class="mono">GMT+6</span></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="card-foot">
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p-intro" data-go="intro">Intro</button>
+      <a class="tab" href="index.html">Work<sup>12</sup></a>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-about" data-go="about">About</button>
+      <a class="tab" href="resume.pdf" target="_blank" rel="noopener">Résumé <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 12L5 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></a>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-contact" data-go="contact">Contact</button>
+    </nav>
+  </div>
+</main>
+
+<ul class="links" aria-label="Profiles">
+  <li><a href="https://www.behance.net/arifulislam94" target="_blank" rel="noopener" aria-label="Behance" title="Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm-.169-6.721a2.13 2.13 0 0 0 1.37-.43c.373-.33.568-.817.522-1.312a1.663 1.663 0 0 0-.17-.82 1.38 1.38 0 0 0-.453-.502 1.92 1.92 0 0 0-.667-.247 4.169 4.169 0 0 0-.773-.07h-3.07v3.381h3.241Zm11.678.635a1.966 1.966 0 0 0-1.516-.551 2.389 2.389 0 0 0-1.103.229 2.226 2.226 0 0 0-.705.565 2.042 2.042 0 0 0-.374.712 3.264 3.264 0 0 0-.128.669h4.769a3.07 3.07 0 0 0-.943-1.624Zm-3.786-6.374h5.973v1.455h-5.973V4.524Z"/></svg></a></li>
+  <li><a href="http://dribbble.com/Ariful_drib" target="_blank" rel="noopener" aria-label="Dribbble" title="Dribbble"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4 1.73 1.358 3.92 2.166 6.29 2.166 1.42 0 2.77-.29 4-.814zm-11.62-2.58c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.683.026 9.477-1.248-1.698-3.018-3.53-5.558-3.8-5.928-2.868 1.35-5.01 3.99-5.676 7.17zM9.6 2.052c.282.38 2.145 2.914 3.822 6 3.645-1.365 5.19-3.44 5.373-3.702-1.81-1.61-4.19-2.586-6.795-2.586-.825 0-1.63.1-2.4.285zm10.335 3.483c-.218.29-1.935 2.493-5.724 4.04.24.49.47.985.68 1.486.08.18.15.36.22.53 3.41-.43 6.8.26 7.14.33-.02-2.42-.88-4.64-2.31-6.38z"/></svg></a></li>
+  <li><a href="https://www.linkedin.com/profile-thirdparty-redirect/AgEBc3bG1z-FgQAAAaExXLio5u3vXU01W9ogGtKEso4_G-0yl45E5gmI6MNIbORHqq-v1LxatX1OHkijMDv8eheDRreaeuX7MEqN9yOExIU8QkN_CSJhmj_efEqRLc4" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li>
+  <li><a href="http://twitter.com/MdArifulRazib" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
+</ul>
+
+<script>
+// old one-page links (#work, #index) now live on the main page
+if (/^#(work|index|services)$/.test(location.hash)) location.replace("index.html");
+
+const $ = s => document.querySelector(s);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// ---- year + Dhaka clock
+const fmt = new Intl.DateTimeFormat("en-US", {timeZone:"Asia/Dhaka", hour:"2-digit", minute:"2-digit", second:"2-digit", hour12:true});
+const tick = () => $("#clock").textContent = fmt.format(new Date());
+tick(); setInterval(tick, 1000);
+
+// ---- selected work thumbnails
+const FEAT = [
+  {t:"Bangladesh Tourism", i:"4577ff253789591.Y3JvcCwxMDA2MCw3ODY4LDAsMA.png"},
+  {t:"Home Find App", i:"e6a910239689005.Y3JvcCw0MDQ2LDMxNjUsODAsMA.png"},
+  {t:"Admin Portal", i:"dcf56c234552601.Y3JvcCw3NjcwLDYwMDAsMTcwLDA.png"}
+];
+$("#peek").innerHTML = FEAT.map(p =>
+  `<a href="index.html"><img src="images/${p.i}" alt="${p.t}" loading="lazy" width="808" height="632"><span>${p.t}</span></a>`).join("");
+
+// ---- card tabs
+const panels = {intro:"#p-intro", about:"#p-about", contact:"#p-contact"};
+function show(key, push){
+  if (!panels[key]) key = "intro";
+  document.querySelectorAll(".panel").forEach(p => p.classList.toggle("on", "#" + p.id === panels[key]));
+  document.querySelectorAll("[role=tab]").forEach(t => t.setAttribute("aria-selected", t.dataset.go === key));
+  if (push) history.replaceState(null, "", key === "intro" ? location.pathname : "#" + key);
+}
+document.querySelectorAll("[data-go]").forEach(el => el.addEventListener("click", e => {
+  e.preventDefault(); show(el.dataset.go, true);
+}));
+// arrow keys between tabs
+$(".tabs").addEventListener("keydown", e => {
+  if (!["ArrowLeft","ArrowRight"].includes(e.key)) return;
+  const all = [...document.querySelectorAll(".card-foot .tab")];
+  const i = all.indexOf(document.activeElement);
+  if (i < 0) return;
+  all[(i + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length].focus();
+});
+show(location.hash.slice(1));
+addEventListener("hashchange", () => show(location.hash.slice(1)));
+
+// ---- scribble background: move to draw, hold to keep the line longer
+(() => {
+  const cv = $("#scribble");
+  if (reduce || matchMedia("(hover: none)").matches) return;
+  const ctx = cv.getContext("2d");
+  let W, H, dpr, pts = [], down = false, raf = 0, last = null, dist = 0;
+  // same Gemini-style palette as the profile photo; colour flows along the stroke
+  const PAL = [[66,133,244],[123,108,246],[176,108,240],[224,119,154],[242,193,78],[90,209,160],[76,155,255]];
+  const colorAt = (d, a) => {
+    const f = ((d / 260) % PAL.length + PAL.length) % PAL.length, i = Math.floor(f), t = f - i;
+    const c1 = PAL[i], c2 = PAL[(i + 1) % PAL.length];
+    const m = j => Math.round(c1[j] + (c2[j] - c1[j]) * t);
+    return `rgba(${m(0)},${m(1)},${m(2)},${a})`;
+  };
+  const size = () => { dpr = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+  size(); addEventListener("resize", size);
+
+  addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse") return;
+    if (e.target !== cv) { last = null; return; }
+    if (last) dist += Math.hypot(e.clientX - last.x, e.clientY - last.y);
+    const p = {x:e.clientX, y:e.clientY, t:performance.now(), keep:down, brk:!last, d:dist};
+    pts.push(p); last = p;
+    if (!raf) raf = requestAnimationFrame(draw);
+  }, {passive:true});
+  cv.addEventListener("pointerdown", () => down = true);
+  addEventListener("pointerup", () => down = false);
+  document.documentElement.addEventListener("mouseleave", () => last = null);
+
+  function draw(){
+    const now = performance.now();
+    pts = pts.filter(p => now - p.t < (p.keep ? 7000 : 1300));
+    ctx.clearRect(0, 0, W, H);
+    ctx.lineCap = ctx.lineJoin = "round";
+    for (let i = 1; i < pts.length; i++){
+      const a = pts[i-1], b = pts[i];
+      if (b.brk) continue;
+      const life = b.keep ? 7000 : 1300, k = Math.max(0, 1 - (now - b.t) / life);
+      const g = ctx.createLinearGradient(a.x, a.y, b.x, b.y);
+      g.addColorStop(0, colorAt(a.d, k * .95)); g.addColorStop(1, colorAt(b.d, k * .95));
+      ctx.strokeStyle = g;
+      ctx.shadowColor = colorAt(b.d, k * .5); ctx.shadowBlur = 8;
+      ctx.lineWidth = b.keep ? 3.2 : 2.4;
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+    raf = pts.length ? requestAnimationFrame(draw) : 0;
+  }
+})();
+</script>
+</body>
+</html>
