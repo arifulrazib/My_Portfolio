@@ -75,11 +75,9 @@ body.home{min-height:100vh;min-height:100svh;background:var(--night);color:var(-
   display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
   padding:calc(max(64px, 8vh) + env(safe-area-inset-top)) 18px calc(56px + env(safe-area-inset-bottom))}
 #scribble{position:fixed;inset:0;width:100%;height:100%;z-index:0;touch-action:none;cursor:crosshair}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;
+.topbar{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:flex-end;align-items:center;
   padding:calc(16px + env(safe-area-inset-top)) clamp(18px,3vw,32px) 16px;pointer-events:none;color:rgba(247,246,242,.6)}
 .topbar>*{pointer-events:auto}
-.logo{font-weight:900;font-size:20px;letter-spacing:-.04em;color:var(--paper);text-decoration:none}
-.logo b{color:var(--hot)}
 .hint{position:fixed;z-index:1;left:clamp(18px,3vw,32px);bottom:calc(22px + env(safe-area-inset-bottom));color:rgba(247,246,242,.42);pointer-events:none;display:flex;align-items:center;gap:8px}
 .hint svg{width:16px;height:16px}
 
@@ -101,34 +99,36 @@ body.home .links,body.home .topbar{transition:opacity .8s var(--ease) .25s}
   background-image:linear-gradient(to right,rgba(255,255,255,.1) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.1) 1px,transparent 1px);
   background-size:clamp(72px,7.5vw,104px) clamp(72px,7.5vw,104px);background-position:center;
   -webkit-mask-image:radial-gradient(circle at center,#000 0,#000 30%,transparent 62%);mask-image:radial-gradient(circle at center,#000 0,#000 30%,transparent 62%);
-  animation:iGrid 1s var(--ease) both}
+  animation:iGrid 1.4s var(--ease) both}
 @keyframes iGrid{from{opacity:0;transform:scale(1.35)}to{opacity:1;transform:scale(1)}}
 .i-glow{position:absolute;width:min(70vmin,620px);aspect-ratio:1;border-radius:50%;filter:blur(70px);opacity:0;
   background:conic-gradient(#4285f4,#7b6cf6,#b06cf0,#e0779a,#f2c14e,#5ad1a0,#4c9bff,#4285f4);
-  animation:iGlowIn .9s var(--ease) .1s forwards,turn 6s linear infinite}
+  animation:iGlowIn 1.2s var(--ease) .15s forwards,turn 6s linear infinite}
 @keyframes iGlowIn{to{opacity:.32}}
 .i-core{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;transition:transform .9s var(--ease),opacity .6s var(--ease)}
-.i-ava{animation:iPop .6s var(--ease) .05s both}
+.i-ava{animation:iPop .8s var(--ease) .1s both}
 @keyframes iPop{from{opacity:0;transform:scale(.6) rotate(-8deg)}}
 .i-name{display:flex;overflow:hidden;padding:0 .04em .08em;font-weight:600;font-size:clamp(40px,7.5vw,84px);line-height:1.02;letter-spacing:-.04em;margin-top:8px}
-.i-name span{display:inline-block;transform:translateY(105%);animation:iUp .55s var(--ease) both;animation-delay:calc(.2s + var(--i) * .025s)}
+.i-name span{display:inline-block;transform:translateY(105%);animation:iUp .75s var(--ease) both;animation-delay:calc(.35s + var(--i) * .04s)}
 @keyframes iUp{to{transform:none}}
-.i-role{color:rgba(247,246,242,.6);font-size:clamp(14px,1.6vw,17px);animation:iFade .5s var(--ease) .55s both}
+.i-role{color:rgba(247,246,242,.6);font-size:clamp(14px,1.6vw,17px);animation:iFade .7s var(--ease) .95s both}
 @keyframes iFade{from{opacity:0;transform:translateY(8px)}}
-.i-bar{width:min(220px,50vw);height:2px;border-radius:2px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:14px;animation:iFade .4s var(--ease) .1s both}
+.i-bar{width:min(220px,50vw);height:2px;border-radius:2px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:14px;animation:iFade .5s var(--ease) .2s both}
 .i-bar b{display:block;height:100%;transform-origin:left;transform:scaleX(0);
   background:linear-gradient(90deg,#4285f4,#7b6cf6,#b06cf0,#e0779a,#f2c14e,#5ad1a0)}
-.i-count{color:rgba(247,246,242,.5);font-variant-numeric:tabular-nums;animation:iFade .4s var(--ease) .1s both}
+.i-count{color:rgba(247,246,242,.5);font-variant-numeric:tabular-nums;animation:iFade .5s var(--ease) .2s both}
 .i-skip{position:absolute;right:clamp(18px,3vw,32px);bottom:calc(22px + env(safe-area-inset-bottom));color:rgba(247,246,242,.5);padding:10px 4px;transition:color .25s}
 .i-skip:hover{color:var(--paper)}
 /* exit: content zooms toward you and the curtain fades to reveal the card */
+/* motion waits (paused) until intro.js adds .go once the font is ready */
+#intro:not(.go):not(.out) *{animation-play-state:paused}
 #intro.out{opacity:0;pointer-events:none}
 #intro.out .i-core{transform:scale(1.12);opacity:0}
 #intro.out .i-grid{transform:scale(1.15);transition:transform .9s var(--ease)}
 /* work page: light version on the paper background, page content rises in after */
 body.work.intro-on #intro,body.work #intro.out{background:var(--paper);color:var(--ink)}
 body.work .i-grid{background-image:linear-gradient(to right,rgba(20,20,20,.08) 1px,transparent 1px),linear-gradient(to bottom,rgba(20,20,20,.08) 1px,transparent 1px)}
-body.work .i-glow{animation:iGlowInSoft .9s var(--ease) .1s forwards,turn 6s linear infinite}
+body.work .i-glow{animation:iGlowInSoft 1.2s var(--ease) .15s forwards,turn 6s linear infinite}
 @keyframes iGlowInSoft{to{opacity:.22}}
 body.work .i-role{color:rgba(20,20,20,.55)}
 body.work .i-bar{background:rgba(20,20,20,.1)}
